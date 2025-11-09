@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://bxrthnxuundfb"]
+
+[ext_resource type="Texture2D" uid="uid://de50w3ctmg05s" path="res://icon.svg" id="1_ig7tw"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Node" type="Node" parent="."]
+
+[node name="Node2D" type="Node2D" parent="Node"]
+
+[node name="Sprite2D" type="Sprite2D" parent="Node/Node2D"]
+
+[node name="GDExample" type="GDExample" parent="Node/Node2D/Sprite2D"]
+texture = ExtResource("1_ig7tw")
+centered = false

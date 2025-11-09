@@ -1,0 +1,63 @@
+# Godot-specific ignores
+demo/main/.godot/
+*.tmp
+
+# SCons
+.sconsign.dblite
+.scons_env.json
+
+# Build artifacts
+demo/bin/
+*.o
+*.os
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Compiled Object files
+*.slo
+*.lo
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
